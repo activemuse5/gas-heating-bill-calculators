@@ -185,11 +185,11 @@
       <div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#9a3412" stroke-width="2" stroke-linecap="round"><path d="M6 2h12v20l-3-2-3 2-3-2-3 2z"/><path d="M9 7h6M9 11h6"/></svg></div>
       <div><h3>1. Monthly Gas Bill Calculator</h3><p>Estimate your bill from CCF used, therm factor and price per therm.</p></div></div>
       <div class="fields">
-        <div class="field"><label for="t1-ccf">Gas used (CCF)</label><input id="t1-ccf" type="number" min="0" step="any" value="80"></div>
-        <div class="field"><label for="t1-factor">Therm factor (therms/CCF)</label><input id="t1-factor" type="number" min="0" step="any" value="1.037"></div>
-        <div class="field"><label for="t1-price">Price ($ per therm)</label><input id="t1-price" type="number" min="0" step="any" value="1.50"></div>
-        <div class="field"><label for="t1-fixed">Fixed monthly charge ($)</label><input id="t1-fixed" type="number" min="0" step="any" value="12"></div>
-        <div class="field"><label for="t1-tax">Tax &amp; fees (%)</label><input id="t1-tax" type="number" min="0" step="any" value="0"></div>
+        <div class="field"><label for="t1-ccf">Gas used (CCF)</label><input id="t1-ccf" type="number" inputmode="decimal" min="0" step="any" value="80"></div>
+        <div class="field"><label for="t1-factor">Therm factor (therms/CCF)</label><input id="t1-factor" type="number" inputmode="decimal" min="0" step="any" value="1.037"></div>
+        <div class="field"><label for="t1-price">Price ($ per therm)</label><input id="t1-price" type="number" inputmode="decimal" min="0" step="any" value="1.50"></div>
+        <div class="field"><label for="t1-fixed">Fixed monthly charge ($)</label><input id="t1-fixed" type="number" inputmode="decimal" min="0" step="any" value="12"></div>
+        <div class="field"><label for="t1-tax">Tax &amp; fees (%)</label><input id="t1-tax" type="number" inputmode="decimal" min="0" step="any" value="0"></div>
       </div>
       <div class="result"><div class="big-label">Estimated monthly bill</div><div class="big" id="t1-total">$136.44</div>
       <div class="stats">
@@ -205,8 +205,8 @@
       <div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#9a3412" stroke-width="2" stroke-linecap="round"><path d="M4 7h13M13 3l4 4-4 4M20 17H7M11 13l-4 4 4 4"/></svg></div>
       <div><h3>2. CCF to Therms Converter</h3><p>Convert gas volume to heat: therms, MMBtu and kWh equivalent.</p></div></div>
       <div class="fields">
-        <div class="field"><label for="t2-ccf">Gas volume (CCF)</label><input id="t2-ccf" type="number" min="0" step="any" value="100"></div>
-        <div class="field"><label for="t2-factor">Therm factor (therms/CCF)</label><input id="t2-factor" type="number" min="0" step="any" value="1.037"></div>
+        <div class="field"><label for="t2-ccf">Gas volume (CCF)</label><input id="t2-ccf" type="number" inputmode="decimal" min="0" step="any" value="100"></div>
+        <div class="field"><label for="t2-factor">Therm factor (therms/CCF)</label><input id="t2-factor" type="number" inputmode="decimal" min="0" step="any" value="1.037"></div>
       </div>
       <div class="result"><div class="big-label">Therms</div><div class="big" id="t2-therms">103.70</div>
       <div class="stats">
@@ -222,10 +222,10 @@
       <div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#9a3412" stroke-width="2" stroke-linecap="round"><path d="M12 2s5 4.5 5 9.5a5 5 0 0 1-10 0C7 8 9 6 10 4c.5 1.5 1.5 2.5 2.5 3C12 5.5 12 3.5 12 2z"/></svg></div>
       <div><h3>3. Gas Appliance Running Cost Calculator</h3><p>What a furnace, stove or dryer costs to run, from its BTU/hr rating.</p></div></div>
       <div class="fields">
-        <div class="field"><label for="t3-btu">Appliance rating (BTU/hr)</label><input id="t3-btu" type="number" min="0" step="any" value="40000"></div>
-        <div class="field"><label for="t3-hours">Hours per day</label><input id="t3-hours" type="number" min="0" step="any" value="5"></div>
-        <div class="field"><label for="t3-days">Days per month</label><input id="t3-days" type="number" min="0" step="any" value="30"></div>
-        <div class="field"><label for="t3-price">Price ($ per therm)</label><input id="t3-price" type="number" min="0" step="any" value="1.50"></div>
+        <div class="field"><label for="t3-btu">Appliance rating (BTU/hr)</label><input id="t3-btu" type="number" inputmode="decimal" min="0" step="any" value="40000"></div>
+        <div class="field"><label for="t3-hours">Hours per day</label><input id="t3-hours" type="number" inputmode="decimal" min="0" step="any" value="5"></div>
+        <div class="field"><label for="t3-days">Days per month</label><input id="t3-days" type="number" inputmode="decimal" min="0" step="any" value="30"></div>
+        <div class="field"><label for="t3-price">Price ($ per therm)</label><input id="t3-price" type="number" inputmode="decimal" min="0" step="any" value="1.50"></div>
       </div>
       <div class="result"><div class="big-label">Cost per month</div><div class="big" id="t3-monthly">$90.00</div>
       <div class="stats">
@@ -241,11 +241,11 @@
       <div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#9a3412" stroke-width="2" stroke-linecap="round"><path d="M3 21h18M5 21V8l7-5 7 5v13"/><path d="M10 21v-6h4v6"/></svg></div>
       <div><h3>4. Furnace Upgrade Savings Calculator</h3><p>Therms and dollars saved moving to a higher-AFUE furnace, with payback.</p></div></div>
       <div class="fields">
-        <div class="field"><label for="t4-load">Heat delivered per season (MMBtu)</label><input id="t4-load" type="number" min="0" step="any" value="60"></div>
-        <div class="field"><label for="t4-price">Price ($ per therm)</label><input id="t4-price" type="number" min="0" step="any" value="1.50"></div>
-        <div class="field"><label for="t4-old">Old furnace AFUE (%)</label><input id="t4-old" type="number" min="1" max="100" step="any" value="80"></div>
-        <div class="field"><label for="t4-new">New furnace AFUE (%)</label><input id="t4-new" type="number" min="1" max="100" step="any" value="95"></div>
-        <div class="field"><label for="t4-extra">Extra installed cost ($)</label><input id="t4-extra" type="number" min="0" step="any" value="1500"></div>
+        <div class="field"><label for="t4-load">Heat delivered per season (MMBtu)</label><input id="t4-load" type="number" inputmode="decimal" min="0" step="any" value="60"></div>
+        <div class="field"><label for="t4-price">Price ($ per therm)</label><input id="t4-price" type="number" inputmode="decimal" min="0" step="any" value="1.50"></div>
+        <div class="field"><label for="t4-old">Old furnace AFUE (%)</label><input id="t4-old" type="number" inputmode="decimal" min="1" max="100" step="any" value="80"></div>
+        <div class="field"><label for="t4-new">New furnace AFUE (%)</label><input id="t4-new" type="number" inputmode="decimal" min="1" max="100" step="any" value="95"></div>
+        <div class="field"><label for="t4-extra">Extra installed cost ($)</label><input id="t4-extra" type="number" inputmode="decimal" min="0" step="any" value="1500"></div>
       </div>
       <div class="result"><div class="big-label">Savings per season</div><div class="big" id="t4-save">$177.63</div>
       <div class="stats">
@@ -261,14 +261,14 @@
       <div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#9a3412" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg></div>
       <div><h3>5. Heating Fuel Comparison Calculator</h3><p>Gas vs propane vs oil vs electric vs heat pump, per million Btu delivered.</p></div></div>
       <div class="fields">
-        <div class="field"><label for="t5-gas">Natural gas ($/therm)</label><input id="t5-gas" type="number" min="0" step="any" value="1.50"></div>
-        <div class="field"><label for="t5-gas-eff">Gas furnace AFUE (%)</label><input id="t5-gas-eff" type="number" min="1" max="100" step="any" value="95"></div>
-        <div class="field"><label for="t5-prop">Propane ($/gallon)</label><input id="t5-prop" type="number" min="0" step="any" value="2.50"></div>
-        <div class="field"><label for="t5-prop-eff">Propane furnace AFUE (%)</label><input id="t5-prop-eff" type="number" min="1" max="100" step="any" value="90"></div>
-        <div class="field"><label for="t5-oil">Heating oil ($/gallon)</label><input id="t5-oil" type="number" min="0" step="any" value="3.50"></div>
-        <div class="field"><label for="t5-oil-eff">Oil furnace AFUE (%)</label><input id="t5-oil-eff" type="number" min="1" max="100" step="any" value="83"></div>
-        <div class="field"><label for="t5-elec">Electricity ($/kWh)</label><input id="t5-elec" type="number" min="0" step="any" value="0.17"></div>
-        <div class="field"><label for="t5-cop">Heat pump COP</label><input id="t5-cop" type="number" min="0.1" step="any" value="3"></div>
+        <div class="field"><label for="t5-gas">Natural gas ($/therm)</label><input id="t5-gas" type="number" inputmode="decimal" min="0" step="any" value="1.50"></div>
+        <div class="field"><label for="t5-gas-eff">Gas furnace AFUE (%)</label><input id="t5-gas-eff" type="number" inputmode="decimal" min="1" max="100" step="any" value="95"></div>
+        <div class="field"><label for="t5-prop">Propane ($/gallon)</label><input id="t5-prop" type="number" inputmode="decimal" min="0" step="any" value="2.50"></div>
+        <div class="field"><label for="t5-prop-eff">Propane furnace AFUE (%)</label><input id="t5-prop-eff" type="number" inputmode="decimal" min="1" max="100" step="any" value="90"></div>
+        <div class="field"><label for="t5-oil">Heating oil ($/gallon)</label><input id="t5-oil" type="number" inputmode="decimal" min="0" step="any" value="3.50"></div>
+        <div class="field"><label for="t5-oil-eff">Oil furnace AFUE (%)</label><input id="t5-oil-eff" type="number" inputmode="decimal" min="1" max="100" step="any" value="83"></div>
+        <div class="field"><label for="t5-elec">Electricity ($/kWh)</label><input id="t5-elec" type="number" inputmode="decimal" min="0" step="any" value="0.17"></div>
+        <div class="field"><label for="t5-cop">Heat pump COP</label><input id="t5-cop" type="number" inputmode="decimal" min="0.1" step="any" value="3"></div>
       </div>
       <div class="result"><div class="big-label">Cheapest delivered heat</div><div class="big" id="t5-best">Natural gas — $15.79</div>
       <div class="stats">
@@ -285,10 +285,10 @@
       <div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#9a3412" stroke-width="2" stroke-linecap="round"><path d="M12 2.7s6.5 7 6.5 11.5a6.5 6.5 0 1 1-13 0C5.5 9.7 12 2.7 12 2.7z"/></svg></div>
       <div><h3>6. Gas Water Heater Cost Calculator</h3><p>Monthly and yearly gas cost of heating your household's hot water.</p></div></div>
       <div class="fields">
-        <div class="field"><label for="t6-gal">Hot water used (gal/day)</label><input id="t6-gal" type="number" min="0" step="any" value="50"></div>
-        <div class="field"><label for="t6-rise">Temperature rise (°F)</label><input id="t6-rise" type="number" min="0" step="any" value="65"></div>
-        <div class="field"><label for="t6-uef">Heater UEF (e.g. 0.65)</label><input id="t6-uef" type="number" min="0.01" step="any" value="0.65"></div>
-        <div class="field"><label for="t6-price">Price ($ per therm)</label><input id="t6-price" type="number" min="0" step="any" value="1.50"></div>
+        <div class="field"><label for="t6-gal">Hot water used (gal/day)</label><input id="t6-gal" type="number" inputmode="decimal" min="0" step="any" value="50"></div>
+        <div class="field"><label for="t6-rise">Temperature rise (°F)</label><input id="t6-rise" type="number" inputmode="decimal" min="0" step="any" value="65"></div>
+        <div class="field"><label for="t6-uef">Heater UEF (e.g. 0.65)</label><input id="t6-uef" type="number" inputmode="decimal" min="0.01" step="any" value="0.65"></div>
+        <div class="field"><label for="t6-price">Price ($ per therm)</label><input id="t6-price" type="number" inputmode="decimal" min="0" step="any" value="1.50"></div>
       </div>
       <div class="result"><div class="big-label">Cost per month</div><div class="big" id="t6-monthly">$19.03</div>
       <div class="stats">
@@ -349,6 +349,7 @@
       <a href="https://activemuse5.github.io/paycheck-calculators/">Paycheck Calculators</a>
       <a href="https://activemuse5.github.io/sales-tax-calculators/">Sales Tax Calculators</a>
       <a href="https://activemuse5.github.io/date-time-calculators/">Date &amp; Time Calculators</a>
+      <a href="https://activemuse5.github.io/fuel-cost-mileage-calculators/">Fuel Cost &amp; Mileage Calculators</a>
     </div>
   </section>
 
