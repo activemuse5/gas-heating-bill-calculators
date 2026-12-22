@@ -197,7 +197,7 @@
 
   <section id="tools">
     <h2 class="sec">The six gas &amp; heating bill calculators</h2>
-    <p class="secsub">All six run entirely in your browser. Defaults are worked examples — replace them with the numbers from your own bill and appliance labels.</p>
+    <p class="secsub">All six run entirely in your browser. Defaults are worked examples — replace them with the numbers from your own bill and appliance labels. Your entries are kept in the page address as you type, so you can bookmark or share a link with your numbers already filled in.</p>
     <div class="grid">
 
     <article class="tool" id="tool-bill">
@@ -340,7 +340,7 @@
       <h3>Guide 3 — Comparing heating fuels fairly: cost per million Btu delivered</h3>
       <p>A gallon of oil, a therm of gas and a kWh of electricity hold wildly different amounts of heat, so sticker prices cannot be compared directly. The fair unit is cost per million Btu (MMBtu) of heat actually delivered to the house: price × 1,000,000 ÷ (Btu per unit × efficiency), the EIA's comparison method with efficiency included.</p>
       <p class="worked"><b>Worked example:</b> gas at $1.50/therm in a 95% furnace = <b>$15.79/MMBtu</b>; a heat pump at COP 3 on $0.17/kWh = $16.61; propane at $2.50/gal and 90% = $30.37; oil at $3.50/gal and 83% = $30.45; electric resistance = $49.82. Local prices move these rankings — a cheap-electricity area can flip gas and heat pump.</p>
-      <p class="cta">Try it: <a href="#tool-fuel">Tool 5 — Heating Fuel Comparison Calculator</a>. Heating with electricity instead? Price that side with the <a href="https://activemuse5.github.io/electricity-energy-calculators/">electricity bill calculator</a>.</p>
+      <p class="cta">Try it: <a href="#tool-fuel">Tool 5 — Heating Fuel Comparison Calculator</a>. Heating with electricity instead? Price that side with the <a href="https://activemuse5.github.io/electricity-energy-calculators/">electricity bill calculator</a>. Planning backup power for an outage? Size it with the <a href="https://activemuse5.github.io/generator-calculators/">generator sizing and runtime calculators</a>.</p>
     </article>
     <article class="guide">
       <h3>Guide 4 — Why the winter gas bill jumps: compare therms per heating degree day</h3>
@@ -387,7 +387,7 @@
     <div class="trust">
       <div class="box"><h3>About</h3>
         <p>Gas &amp; Heating Bill Calculators is a free set of six tools built on dual-verified published figures: the therm definition (100,000 Btu ≈ 29.307 kWh) and the EIA's 2025 US average heat content of about 1,037 Btu per cubic foot, giving 1 CCF ≈ 1.037 therms (<a href="https://www.eia.gov/">U.S. Energy Information Administration, EIA</a>); the EIA heating-fuel comparison formula, cost per million Btu = price ÷ heat content × 1,000,000, with heat contents of 91,452 Btu per gallon of propane, 138,500 Btu per gallon of heating oil and 3,412 Btu per kWh; typical AFUE ratings of about 80% standard and 90–98% condensing (<a href="https://www.energy.gov/energysaver/">U.S. Department of Energy, Energy Saver</a>); and the water-heating factor of 8.34 Btu per gallon per °F with a typical gas tank UEF of about 0.65. Results are estimates, never your actual bill — your meter and your bill are the truth.</p>
-        <p><strong>Who runs this site:</strong> These gas and heating tools are built and maintained by <strong>Janmesh Kumar</strong>, an individual based in India, as part of <a href="https://activemuse5.github.io/">ActiveMuse Tools</a>. Because a gas bill mixes metered volume, heat content and furnace efficiency, every calculator here prints its formula and constants — therm factor, Btu contents, AFUE or UEF — so you can check each line against your own bill, and those figures are verified against published sources such as the EIA and DOE Energy Saver before a tool goes live. If a therm factor, AFUE figure or worked example looks off, please send a correction to <a href="mailto:janmeshverma6@gmail.com">janmeshverma6@gmail.com</a>. More about the project: <a href="https://activemuse5.github.io/about/">About ActiveMuse Tools</a>. <strong>Last updated: 16 December 2026.</strong></p>
+        <p><strong>Who runs this site:</strong> These gas and heating tools are built and maintained by <strong>Janmesh Kumar</strong>, an individual based in India, as part of <a href="https://activemuse5.github.io/">ActiveMuse Tools</a>. Because a gas bill mixes metered volume, heat content and furnace efficiency, every calculator here prints its formula and constants — therm factor, Btu contents, AFUE or UEF — so you can check each line against your own bill, and those figures are verified against published sources such as the EIA and DOE Energy Saver before a tool goes live. If a therm factor, AFUE figure or worked example looks off, please send a correction to <a href="mailto:janmeshverma6@gmail.com">janmeshverma6@gmail.com</a>. More about the project: <a href="https://activemuse5.github.io/about/">About ActiveMuse Tools</a>. <strong>Last updated: 22 December 2026.</strong></p>
       </div>
       <div class="box"><h3>Privacy</h3>
         <p>Your meter readings stay on your own device: the CCF, price per therm, AFUE and appliance figures you enter are calculated in your browser and are never sent to us, and no account is needed to use any tool. Separately from those inputs, this site uses Google Analytics (GA4) to see aggregate visit patterns, and Google AdSense code is present so ads may be shown; Google and its partners may use cookies to serve and personalise ads based on your visits to this and other sites. You can manage ad personalisation at <a href="https://adssettings.google.com">Google Ads Settings</a> and opt out of some third-party vendors at <a href="https://optout.aboutads.info">aboutads.info</a>. See the full <a href="https://activemuse5.github.io/privacy/">Privacy Policy</a>.</p>
@@ -477,6 +477,38 @@
     set("t6-pergal",gal>0?(daily/gal*100).toFixed(2)+"¢":"0.00¢");
   }
   ["t6-gal","t6-rise","t6-uef","t6-price"].forEach(function(id){on(id,calcT6);});
+
+  /* URL state: entries live in the address bar (share/bookmark with numbers
+     filled in). Only known input ids with plain numeric values are restored;
+     only values changed from the defaults are written, debounced because
+     replaceState throws if called too frequently. Canonical stays clean. */
+  var urlIds=["t1-ccf","t1-factor","t1-price","t1-fixed","t1-tax","t2-ccf","t2-factor","t3-btu","t3-hours","t3-days","t3-price","t4-load","t4-price","t4-old","t4-new","t4-extra","t5-gas","t5-gas-eff","t5-prop","t5-prop-eff","t5-oil","t5-oil-eff","t5-elec","t5-cop","t6-gal","t6-rise","t6-uef","t6-price"];
+  var urlDefaults={};
+  urlIds.forEach(function(id){ urlDefaults[id]=document.getElementById(id).value; });
+  try{
+    var urlParams=new URLSearchParams(window.location.search);
+    urlIds.forEach(function(id){
+      var v=urlParams.get(id);
+      if(v!==null&&/^-?\d*\.?\d+$/.test(v)) document.getElementById(id).value=v;
+    });
+  }catch(e){}
+  var urlTimer=null;
+  function writeUrlState(){
+    try{
+      var url=new URL(window.location.href);
+      urlIds.forEach(function(id){
+        var v=document.getElementById(id).value;
+        if(v!==urlDefaults[id]&&/^-?\d*\.?\d+$/.test(v)) url.searchParams.set(id,v);
+        else url.searchParams.delete(id);
+      });
+      window.history.replaceState(null,"",url);
+    }catch(e){}
+  }
+  urlIds.forEach(function(id){
+    document.getElementById(id).addEventListener("input",function(){
+      clearTimeout(urlTimer); urlTimer=setTimeout(writeUrlState,400);
+    });
+  });
 
   calcT1(); calcT2(); calcT3(); calcT4(); calcT5(); calcT6();
 })();
