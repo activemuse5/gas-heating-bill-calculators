@@ -218,7 +218,7 @@
         <div class="field"><label for="t1-fixed">Fixed monthly charge ($)</label><input id="t1-fixed" type="number" inputmode="decimal" min="0" step="any" value="12"></div>
         <div class="field"><label for="t1-tax">Tax &amp; fees (%)</label><input id="t1-tax" type="number" inputmode="decimal" min="0" step="any" value="0"></div>
       </div>
-      <div class="result"><div class="big-label">Estimated monthly bill</div><div class="big" id="t1-total">$136.44</div>
+      <div class="result" aria-live="polite"><div class="big-label">Estimated monthly bill</div><div class="big" id="t1-total">$136.44</div>
       <div class="stats">
         <div class="stat"><div class="v" id="t1-therms">82.96</div><div class="k">Therms used</div></div>
         <div class="stat"><div class="v" id="t1-usage">$124.44</div><div class="k">Usage charge</div></div>
@@ -235,7 +235,7 @@
         <div class="field"><label for="t2-ccf">Gas volume (CCF)</label><input id="t2-ccf" type="number" inputmode="decimal" min="0" step="any" value="100"></div>
         <div class="field"><label for="t2-factor">Therm factor (therms/CCF)</label><input id="t2-factor" type="number" inputmode="decimal" min="0" step="any" value="1.037"></div>
       </div>
-      <div class="result"><div class="big-label">Therms</div><div class="big" id="t2-therms">103.70</div>
+      <div class="result" aria-live="polite"><div class="big-label">Therms</div><div class="big" id="t2-therms">103.70</div>
       <div class="stats">
         <div class="stat"><div class="v" id="t2-mmbtu">10.37</div><div class="k">MMBtu (million Btu)</div></div>
         <div class="stat"><div class="v" id="t2-kwh">3,039</div><div class="k">kWh equivalent</div></div>
@@ -254,7 +254,7 @@
         <div class="field"><label for="t3-days">Days per month</label><input id="t3-days" type="number" inputmode="decimal" min="0" step="any" value="30"></div>
         <div class="field"><label for="t3-price">Price ($ per therm)</label><input id="t3-price" type="number" inputmode="decimal" min="0" step="any" value="1.50"></div>
       </div>
-      <div class="result"><div class="big-label">Cost per month</div><div class="big" id="t3-monthly">$90.00</div>
+      <div class="result" aria-live="polite"><div class="big-label">Cost per month</div><div class="big" id="t3-monthly">$90.00</div>
       <div class="stats">
         <div class="stat"><div class="v" id="t3-perhour">$0.60</div><div class="k">Cost per hour</div></div>
         <div class="stat"><div class="v" id="t3-thermsday">2.00</div><div class="k">Therms per day</div></div>
@@ -274,7 +274,7 @@
         <div class="field"><label for="t4-new">New furnace AFUE (%)</label><input id="t4-new" type="number" inputmode="decimal" min="1" max="100" step="any" value="95"></div>
         <div class="field"><label for="t4-extra">Extra installed cost ($)</label><input id="t4-extra" type="number" inputmode="decimal" min="0" step="any" value="1500"></div>
       </div>
-      <div class="result"><div class="big-label">Savings per season</div><div class="big" id="t4-save">$177.63</div>
+      <div class="result" aria-live="polite"><div class="big-label">Savings per season</div><div class="big" id="t4-save">$177.63</div>
       <div class="stats">
         <div class="stat"><div class="v" id="t4-oldtherms">750</div><div class="k">Old furnace therms</div></div>
         <div class="stat"><div class="v" id="t4-newtherms">632</div><div class="k">New furnace therms</div></div>
@@ -297,7 +297,7 @@
         <div class="field"><label for="t5-elec">Electricity ($/kWh)</label><input id="t5-elec" type="number" inputmode="decimal" min="0" step="any" value="0.17"></div>
         <div class="field"><label for="t5-cop">Heat pump COP</label><input id="t5-cop" type="number" inputmode="decimal" min="0.1" step="any" value="3"></div>
       </div>
-      <div class="result"><div class="big-label">Cheapest delivered heat</div><div class="big" id="t5-best">Natural gas — $15.79</div>
+      <div class="result" aria-live="polite"><div class="big-label">Cheapest delivered heat</div><div class="big" id="t5-best">Natural gas — $15.79</div>
       <div class="stats">
         <div class="stat"><div class="v" id="t5-gas-out">$15.79</div><div class="k">Natural gas / MMBtu</div></div>
         <div class="stat"><div class="v" id="t5-hp-out">$16.61</div><div class="k">Heat pump / MMBtu</div></div>
@@ -317,7 +317,7 @@
         <div class="field"><label for="t6-uef">Heater UEF (e.g. 0.65)</label><input id="t6-uef" type="number" inputmode="decimal" min="0.01" step="any" value="0.65"></div>
         <div class="field"><label for="t6-price">Price ($ per therm)</label><input id="t6-price" type="number" inputmode="decimal" min="0" step="any" value="1.50"></div>
       </div>
-      <div class="result"><div class="big-label">Cost per month</div><div class="big" id="t6-monthly">$19.03</div>
+      <div class="result" aria-live="polite"><div class="big-label">Cost per month</div><div class="big" id="t6-monthly">$19.03</div>
       <div class="stats">
         <div class="stat"><div class="v" id="t6-thermsday">0.417</div><div class="k">Therms per day</div></div>
         <div class="stat"><div class="v" id="t6-yearly">$228.31</div><div class="k">Cost per year</div></div>
@@ -348,7 +348,7 @@
       <h3>Guide 3 — Comparing heating fuels fairly: cost per million Btu delivered</h3>
       <p>A gallon of oil, a therm of gas and a kWh of electricity hold wildly different amounts of heat, so sticker prices cannot be compared directly. The fair unit is cost per million Btu (MMBtu) of heat actually delivered to the house: price × 1,000,000 ÷ (Btu per unit × efficiency), the EIA's comparison method with efficiency included.</p>
       <p class="worked"><b>Worked example:</b> gas at $1.50/therm in a 95% furnace = <b>$15.79/MMBtu</b>; a heat pump at COP 3 on $0.17/kWh = $16.61; propane at $2.50/gal and 90% = $30.37; oil at $3.50/gal and 83% = $30.45; electric resistance = $49.82. Local prices move these rankings — a cheap-electricity area can flip gas and heat pump.</p>
-      <p class="cta">Try it: <a href="#tool-fuel">Tool 5 — Heating Fuel Comparison Calculator</a>. Heating with electricity instead? Price that side with the <a href="https://activemuse5.github.io/electricity-energy-calculators/">electricity bill calculator</a>. Planning backup power for an outage? Size it with the <a href="https://activemuse5.github.io/generator-calculators/">generator sizing and runtime calculators</a>.</p>
+      <p class="cta">Try it: <a href="#tool-fuel">Tool 5 — Heating Fuel Comparison Calculator</a>. Heating with electricity instead? Price that side with the <a href="https://activemuse5.github.io/electricity-energy-calculators/">electricity bill calculator</a>, or compare a heat pump directly — COP, HSPF2 and payback against gas — with the <a href="https://activemuse5.github.io/heat-pump-calculators/">heat pump calculators</a>. Planning backup power for an outage? Size it with the <a href="https://activemuse5.github.io/generator-calculators/">generator sizing and runtime calculators</a>.</p>
     </article>
     <article class="guide">
       <h3>Guide 4 — Why the winter gas bill jumps: compare therms per heating degree day</h3>
@@ -402,7 +402,7 @@
     <div class="trust">
       <div class="box"><h3>About</h3>
         <p>Gas &amp; Heating Bill Calculators is a free set of six tools built on dual-verified published figures: the therm definition (100,000 Btu ≈ 29.307 kWh) and the EIA's 2025 US average heat content of about 1,037 Btu per cubic foot, giving 1 CCF ≈ 1.037 therms (<a href="https://www.eia.gov/">U.S. Energy Information Administration, EIA</a>); the EIA heating-fuel comparison formula, cost per million Btu = price ÷ heat content × 1,000,000, with heat contents of 91,452 Btu per gallon of propane, 138,500 Btu per gallon of heating oil and 3,412 Btu per kWh; typical AFUE ratings of about 80% standard and 90–98% condensing (<a href="https://www.energy.gov/energysaver/">U.S. Department of Energy, Energy Saver</a>); and the water-heating factor of 8.34 Btu per gallon per °F with a typical gas tank UEF of about 0.65. Results are estimates, never your actual bill — your meter and your bill are the truth.</p>
-        <p><strong>Who runs this site:</strong> These gas and heating tools are built and maintained by <strong>Janmesh Kumar</strong>, an individual based in India, as part of <a href="https://activemuse5.github.io/">ActiveMuse Tools</a>. Because a gas bill mixes metered volume, heat content and furnace efficiency, every calculator here prints its formula and constants — therm factor, Btu contents, AFUE or UEF — so you can check each line against your own bill, and those figures are verified against published sources such as the EIA and DOE Energy Saver before a tool goes live. If a therm factor, AFUE figure or worked example looks off, please send a correction to <a href="mailto:janmeshverma6@gmail.com">janmeshverma6@gmail.com</a>. More about the project: <a href="https://activemuse5.github.io/about/">About ActiveMuse Tools</a>. <strong>Last updated: 25 December 2026.</strong></p>
+        <p><strong>Who runs this site:</strong> These gas and heating tools are built and maintained by <strong>Janmesh Kumar</strong>, an individual based in India, as part of <a href="https://activemuse5.github.io/">ActiveMuse Tools</a>. Because a gas bill mixes metered volume, heat content and furnace efficiency, every calculator here prints its formula and constants — therm factor, Btu contents, AFUE or UEF — so you can check each line against your own bill, and those figures are verified against published sources such as the EIA and DOE Energy Saver before a tool goes live. If a therm factor, AFUE figure or worked example looks off, please send a correction to <a href="mailto:janmeshverma6@gmail.com">janmeshverma6@gmail.com</a>. More about the project: <a href="https://activemuse5.github.io/about/">About ActiveMuse Tools</a>. <strong>Last updated: 26 December 2026.</strong></p>
       </div>
       <div class="box"><h3>Privacy</h3>
         <p>Your meter readings stay on your own device: the CCF, price per therm, AFUE and appliance figures you enter are calculated in your browser and are never sent to us, and no account is needed to use any tool. Separately from those inputs, this site uses Google Analytics (GA4) to see aggregate visit patterns, and Google AdSense code is present so ads may be shown; Google and its partners may use cookies to serve and personalise ads based on your visits to this and other sites. You can manage ad personalisation at <a href="https://adssettings.google.com">Google Ads Settings</a> and opt out of some third-party vendors at <a href="https://optout.aboutads.info">aboutads.info</a>. See the full <a href="https://activemuse5.github.io/privacy/">Privacy Policy</a>.</p>
